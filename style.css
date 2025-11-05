@@ -1,0 +1,224 @@
+/* GENERAL STYLING */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #ffe5b4; /* soft peach */
+  color: #1a1a1a;
+}
+
+/* NAVIGATION */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000;
+  padding: 1rem 3rem;
+}
+
+.logo {
+  color: #ffe5b4;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #ffb6b9;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ffe5b4;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffb6b9;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4rem 6rem;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.hero-text h2 {
+  font-size: 2.5rem;
+  color: #000;
+}
+
+.hero-text span {
+  color: #d47f7f;
+}
+
+.hero-text p {
+  margin: 1rem 0 2rem;
+  line-height: 1.7;
+  color: #333;
+}
+
+.btn {
+  background-color: #000;
+  color: #ffe5b4;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #ffb6b9;
+  color: #000;
+}
+
+.hero-img img {
+  width: 300px;
+  border-radius: 50%;
+  border: 5px solid #000;
+}
+
+/* ABOUT */
+.about {
+  padding: 4rem 6rem;
+  background-color: #000;
+  color: #ffe5b4;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #ffb6b9;
+}
+
+.about p {
+  line-height: 1.8;
+}
+
+/* SKILLS */
+.skills {
+  padding: 4rem 6rem;
+}
+
+.skills h2 {
+  color: #000;
+  margin-bottom: 2rem;
+}
+
+.skill-bar {
+  margin-bottom: 1.5rem;
+}
+
+.skill-bar p {
+  margin-bottom: 0.5rem;
+}
+
+.bar {
+  background-color: #ddd;
+  height: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.bar span {
+  display: block;
+  height: 10px;
+  border-radius: 5px;
+  background-color: #000;
+}
+
+.html { width: 90%; background-color: #d47f7f; }
+.css { width: 85%; background-color: #d47f7f; }
+.python { width: 75%; background-color: #d47f7f; }
+.advocacy { width: 95%; background-color: #d47f7f; }
+
+/* PROJECTS */
+.projects {
+  padding: 4rem 6rem;
+  background-color: #000;
+  color: #ffe5b4;
+}
+
+.projects h2 {
+  margin-bottom: 2rem;
+  color: #ffb6b9;
+  text-align: center;
+}
+
+.project-container {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.project-card {
+  background-color: #1a1a1a;
+  border-radius: 15px;
+  padding: 1.5rem;
+  max-width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+.project-card h3 {
+  color: #ffb6b9;
+  margin-bottom: 0.8rem;
+}
+
+.project-card p {
+  line-height: 1.6;
+}
+
+/* CONTACT */
+.contact {
+  padding: 4rem 6rem;
+  text-align: center;
+}
+
+.contact h2 {
+  color: #000;
+  margin-bottom: 1rem;
+}
+
+.contact p {
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.contact ul {
+  list-style: none;
+}
+
+.contact li {
+  margin: 0.5rem 0;
+}
+
+/* FOOTER */
+footer {
+  background-color: #000;
+  color: #ffe5b4;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
